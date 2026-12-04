@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey, I'm Jennita! 👋
 
-<!--
-**jennita-dev/jennita-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Machine Learning Engineering Student
 
-Here are some ideas to get you started:
+I'm passionate about exploring technology, understanding how things work, and finding creative ways to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Currently Exploring
+- Python Programming
+- Artificial Intelligence & Machine Learning
+- Data Structures and Algorithms
+- Problem Solving
+
+### 🚀 My Learning Journey
+- Practising Python through Harvard's CS50P
+- Strengthening my programming fundamentals
+- Exploring practical applications of AI and ML
+- Developing my problem-solving skills
+
+### 💡 Interested In
+- Artificial Intelligence
+- Machine Learning
+- Open-source development
+- Collaborative projects
+- Technology for social impact
+
+### 🌱 My Approach
+
+I believe the best way to learn technology is by experimenting, making mistakes, building things, and continuously improving.
+
+I'm always excited to learn from others, exchange ideas, and explore new possibilities through technology.
+
+**Curious mind. Continuous learner. Future builder.**
